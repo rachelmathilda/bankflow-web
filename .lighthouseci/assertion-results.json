@@ -1,0 +1,58 @@
+[
+  {
+    "name": "minScore",
+    "expected": 0.8,
+    "actual": 0.26,
+    "values": [
+      0.26
+    ],
+    "operator": ">=",
+    "passed": false,
+    "auditProperty": "performance",
+    "auditId": "categories",
+    "level": "warn",
+    "url": "http://localhost:3000/login"
+  },
+  {
+    "name": "minScore",
+    "expected": 0.8,
+    "actual": 0.58,
+    "values": [
+      0.58
+    ],
+    "operator": ">=",
+    "passed": false,
+    "auditProperty": "seo",
+    "auditId": "categories",
+    "level": "warn",
+    "url": "http://localhost:3000/login"
+  },
+  {
+    "name": "minScore",
+    "expected": 0.8,
+    "actual": 0.27,
+    "values": [
+      0.27
+    ],
+    "operator": ">=",
+    "passed": false,
+    "auditProperty": "performance",
+    "auditId": "categories",
+    "level": "warn",
+    "url": "http://localhost:3000/login?redirectTo=%2Fregister"
+  },
+  {
+    "name": "minScore",
+    "expected": 0.8,
+    "actual": 0.58,
+    "values": [
+      0.58
+    ],
+    "operator": ">=",
+    "passed": false,
+    "auditProperty": "seo",
+    "auditId": "categories",
+    "level": "warn",
+    "url": "http://localhost:3000/login?redirectTo=%2Fregister"
+  }
+]

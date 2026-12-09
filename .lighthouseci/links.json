@@ -1,0 +1,4 @@
+{
+  "http://localhost:3000/login": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1794550726673-61479.report.html",
+  "http://localhost:3000/login?redirectTo=%2Fregister": "https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1794550728576-69446.report.html"
+}
